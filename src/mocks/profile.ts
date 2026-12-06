@@ -13,6 +13,8 @@ export const about = {
 const experiencePuti = {
   "company": "Direktorat Pusat Teknologi dan Informasi Universitas Telkom",
   "role": "Frontend Web Developer",
+  "gpa": 0,
+  "max_gpa": 0,
   "type": 1, //1 for work, 2 for study
   "month_start": 12,
   "year_start": 2022,
@@ -31,6 +33,8 @@ const experiencePuti = {
 
 const experienceStudyD3Telkom = {
   "company": "D3 Rekayasa Perangkat Lunak Aplikasi",
+  "gpa": 3.95,
+  "max_gpa": 4.0,
   "role": "Student",
   "type": 2, //1 for work, 2 for study
   "month_start": 9,
@@ -45,6 +49,8 @@ const experienceStudyD3Telkom = {
 
 const experienceStudyS1Telkom = {
   "company": "S1 Informatics",
+  "gpa": 3.88,
+  "max_gpa": 4.0,
   "role": "Student",
   "type": 2, //1 for work, 2 for study
   "month_start": 9,
@@ -60,6 +66,8 @@ const experienceStudyS1Telkom = {
 const experienceWorkTelkom = {
   "company": "D3 Rekayasa Perangkat Lunak Aplikasi",
   "role": "Assistant Lecturer",
+  "gpa": 0,
+  "max_gpa": 0,
   "type": 1, //1 for work, 2 for study
   "month_start": 6,
   "year_start": 2022,
